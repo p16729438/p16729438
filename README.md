@@ -1,1 +1,1 @@
-[![](https://github-stats-extended.vercel.app/api?username=p16729438)](https://github.com/stats-organization/github-stats-extended)
+[![](https://github-stats-extended.vercel.app/api/top-langs?username=p16729438&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=p16729438&langs_count=4&theme=dark_github)
