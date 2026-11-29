@@ -7,7 +7,7 @@
 - **Web** · <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" height="34" align="middle" />
 - **Version Control** · <img src="https://skillicons.dev/icons?i=git" alt="Git" height="34" align="middle" />
 
-## 🐱 My GitHub
+## 📊 My GitHub
 
 ![Most Used Languages](https://github-stats-extended.vercel.app/api/top-langs?username=p16729438&langs_count=4&theme=dark_github)
 
