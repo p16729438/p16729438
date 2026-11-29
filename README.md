@@ -1,15 +1,11 @@
 <h1 align="center">Hi 👋, I'm Gyumin</h1>
 <p align="center">Computer Engineering student at Hankuk University of Foreign Studies</p>
 
-<hr />
-
 ## 🛠️ My Skills
 
 - **Programming** · <img src="https://skillicons.dev/icons?i=java" alt="Java" height="34" align="middle" />
 - **Web** · <img src="https://skillicons.dev/icons?i=html,css" alt="HTML and CSS" height="34" align="middle" />
 - **Version Control** · <img src="https://skillicons.dev/icons?i=git" alt="Git" height="34" align="middle" />
-
-<hr />
 
 ## 🐱 My GitHub
 
